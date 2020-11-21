@@ -1,0 +1,1 @@
+When drawing many sprites in Pygment (many enemies for example), use a [batched draw](https://pyglet.readthedocs.io/en/latest/programming_guide/examplegame.html#drawing-with-batches). 
