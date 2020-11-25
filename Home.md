@@ -11,3 +11,4 @@ Ideas to add to TODO:
 - Abstract enough for first class support for window resizing and full screen. [Example](https://arcade.academy/examples/full_screen_example.html#full-screen-example)
 - Actually understand when and how to use out-of-box Pymunk in Arcade. [Guides](https://arcade.academy/examples/index.html#using-pymunk-for-physics)
   - How should mobs and other entities actually work? What are their hitboxes? 
+- Boss battle. 
