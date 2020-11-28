@@ -19,7 +19,7 @@ We should plan to have some cool physics interactions from the start.
 4. I think I know how to make flying mobs work with the physics engine. What would make sense within a grocery store though? Drones?
 5. Implementing a health-bar type mechanic and making the masks equippable items is a must. This opens that path to having pill-bottle items to recover and gives us a method to incentivize exploring other rooms or combating more difficult zones.
 6. I still think the HAZMAT should make you invincible for a while like the [Super Star](https://www.mariowiki.com/Super_Star) from Mario.
-
+7. Regarding environment variety, aside from adding completely unique "departments" (stages) we could add wet floor signs that decrease friction and possibly cause the player to slip. Other obstacles like this could breath a lot of life into the game. Possibly add a janitor enemy that leaves a slippery trail similar to the wet floor?
 
 ***
 
