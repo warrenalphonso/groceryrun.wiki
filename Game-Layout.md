@@ -3,6 +3,9 @@ We'll have three levels, and each level will have [multiple rooms](https://arcad
 Each level will end when the player reaches the cashier with enough items. (**TODO**: What are all the items we'll have available? Should they vary with level or room?) Each room within levels could have its own theme, i.e. think of each one as a different aisle in a grocery store: toy aisle, produce aisle, bath aisle, outdoor aisle, gardening aisle, etc. 
 
 **@russo**: If we only have three levels (so only 3 opportunities for player to do stuff outside the platformer before each level), I'm not sure how we can add a good longer term side-quest like the stock market idea. Maybe just some dialogue explaining why the character is shopping for what they're shopping for? ([Response One](#r1)) I think we should have some sort of build-up to the final boss. I wish there was some way we could give the game more of a replay reward so people want to play it again and have fun trying to improve something or try a different storyline. Any way we can do this without creating a lot more levels? Maybe just go home after each room/aisle instead of after each level. _I think it's fair to cut the home base from the game at this point._
+
+***
+
 <a name="r1">Response One</a>: The player hears a _buzz_ at the start of each level/stage and a smartphone appears over the screen with a text from "Mom" or something asking you to get item _x_. This could also double as our pause screen or even or TV for news alerts. (Either that or there are intercoms that announce sales to spawn hordes of enemies.)
 
 We should plan to have some cool physics interactions from the start. 
