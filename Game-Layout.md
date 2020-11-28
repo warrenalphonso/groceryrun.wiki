@@ -1,0 +1,11 @@
+We'll have three levels, and each level will have [multiple rooms](https://arcade.academy/examples/sprite_rooms.html). The final level should have a boss battle. 
+
+Each level will end when the player reaches the cashier with enough items. (**TODO**: What are all the items we'll have available? Should they vary with level or room?) Each room within levels could have its own theme, i.e. think of each one as a different aisle in a grocery store: toy aisle, produce aisle, bath aisle, outdoor aisle, gardening aisle, etc. 
+
+**@russo**: If we only have three levels (so only 3 opportunities for player to do stuff outside the platformer before each level), I'm not sure how we can add a good longer term side-quest like the stock market idea. Maybe just some dialogue explaining why the character is shopping for what they're shopping for? I think we should have some sort of build-up to the final boss. I wish there was some way we could give the game more of a replay reward so people want to play it again and have fun trying to improve something or try a different storyline. Any way we can do this without creating a lot more levels? Maybe just go home after each room/aisle instead of after each level. 
+
+We should plan to have some cool physics interactions from the start. 
+1. Have trampolines at certain locations so players need to use it to get an item at a higher platform. How else can these be useful though? Maybe the player can throw stuff on it? Not sure. 
+2. Have crates and carts lying around that the player can push/pull. I was thinking we could do a slope where the player has to get on a cart to go down so that they're immune to enemies as they go down. Maybe a sliding feature so it's harder for them to control their movements if they walk down themselves, so they have a reason to use the cart? Maybe have crates and the player has to create a staircase or something to get to a higher level? They can also be used to push mobs away. 
+3. At some point the player comes across some huge pile of crates and they find a hose and blast them down? I just really want to [copy this tutorial](https://arcade.academy/examples/pymunk_box_stacks.html#pymunk-box-stacks). 
+4. I think I know how to make flying mobs work with the physics engine. What would make sense within a grocery store though? Drones?
