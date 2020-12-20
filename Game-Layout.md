@@ -2,7 +2,7 @@
 
 We'll have three levels, and each level will have [multiple rooms](https://arcade.academy/examples/sprite_rooms.html). The final level should have a boss battle. 
 
-The player hears a _buzz_ at the start of each level/stage and a smartphone appears over the screen with a text from "Mom" or something asking you to get item _x_. This could also double as our pause screen or even or TV for news alerts. (Either that or there are intercoms that announce sales to spawn hordes of enemies.)
+The player hears a _buzz_ at the start of each level/stage and a smartphone appears over the screen with a text from "Mom" or something asking you to get item _x_. This could also double as our pause screen. (Either that or there are intercoms that announce sales to spawn hordes of enemies.)
 
 Each level will end when the player reaches the cashier with enough items. (**@russo**: What are all the items we'll have available? Should they vary with level or room?) Each room within levels could have its own theme, i.e. think of each one as a different aisle in a grocery store: toy aisle, produce aisle, bath aisle, outdoor aisle, gardening aisle, etc. 
 
