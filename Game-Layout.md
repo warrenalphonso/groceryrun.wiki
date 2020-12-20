@@ -14,14 +14,14 @@ Boss battle idea: There's an intercom announcement about Black Friday and like 2
 
 It'll probably be best if we plan enemy functionality and then design levels to take advantage of unique movements/attacks. I'm guessing I'll be able to implement things like line-of-sight attacks (especially shooting in a straight line at the player), running up to the player if they're on the same platform (but not sure if I can do much else in terms of pathing, getting enemies to jump onto platforms to chase players seems complicated), any other ideas on interesting movement/attack themes for enemies? 
 
-We can also do same theme for each particular enemy (like all Fatmans chases player on same platform) or if we're not doing specific animations for movements/attacks, I can have all movements/attacks apply to any enemy and we just pick which ones we want for each placed enemy. 
+We can also do same theme for each particular enemy or if we're not doing specific animations for movements/attacks, I can have all movements/attacks apply to any enemy and we just pick which ones we want for each placed enemy. 
 
 - Fatman: 
-  - ? 
+  - Walks very slowly toward player, on his platform, and can sneeze at them vis line-of-sight. 
 - Karen: 
-  - ? 
+  - Walks back and forth on her platform (too focused on her phone to notice player). 
 - Employee: 
-  - ? 
+  - Runs after player quickly. Only on floors?
 - Janitor: 
   - Leaves a slippery trail  around the area he patrols. 
   - Remember to place a "Wet floor" sign near him. 
